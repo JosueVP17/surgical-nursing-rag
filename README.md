@@ -62,7 +62,7 @@ Save embeddings to chroma/.
 3. Ask questions (example)
 
 ```bash
-python ask.py "hat specific precautions should be taken when mobilizing a patient with drains and catheters?"
+python ask.py "What specific precautions should be taken when mobilizing a patient with drains and catheters?"
 ```
 
 Answers are generated based only on the textbook content. If the information is not present in the database, the fallback is:
